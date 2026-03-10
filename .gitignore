@@ -1,0 +1,11 @@
+
+@"
+target/
+custom-runtime/
+ImageEditor/
+dist/
+*.zip
+*.tar.gz
+*.ps1
+dependency-reduced-pom.xml
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
